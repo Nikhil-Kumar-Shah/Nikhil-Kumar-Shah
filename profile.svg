@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Nikhil Kumar Shah">
+  <rect width="900" height="320" fill="#F9F7F2"/>
+  <rect x="14" y="14" width="872" height="292" fill="none" stroke="#D8D4CC" stroke-width="1"/>
+
+  <!-- Running Header -->
+  <text x="52" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.4" fill="#8B2635">PREFACE</text>
+  <text x="848" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#666666">NIKHILKSHAH.ME</text>
+  <line x1="52" y1="68" x2="848" y2="68" stroke="#141414" stroke-width="1"/>
+
+  <!-- Name & Subtitle -->
+  <text x="52" y="130" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" fill="#141414" letter-spacing="-0.8">Nikhil Kumar Shah</text>
+  <text x="52" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#666666">Systems, Data Analytics &amp; Software Architecture.</text>
+
+  <!-- Dry & Smart Intro -->
+  <text x="52" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" fill="#2B2B2B">
+    Ever notice how most &quot;complex&quot; problems are just messy data wearing a suit?
+  </text>
+  <text x="52" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" fill="#2B2B2B">
+    I strip the suit off, build the system underneath, and document what actually works.
+  </text>
+
+  <!-- Bottom Rule: IIT Madras tag + Name only -->
+  <line x1="52" y1="258" x2="848" y2="258" stroke="#D8D4CC" stroke-width="1"/>
+  <rect x="52" y="270" width="112" height="24" fill="#F2EFE9" stroke="#141414" stroke-width="0.9"/>
+  <text x="108" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#141414">IIT MADRAS</text>
+  <text x="848" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.6" fill="#666666">NIKHIL KUMAR SHAH</text>
+</svg>
