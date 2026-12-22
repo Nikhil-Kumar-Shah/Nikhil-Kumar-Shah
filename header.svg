@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Nikhil Kumar Shah">
+  <rect width="900" height="220" fill="#F9F7F2"/>
+  <rect x="12" y="12" width="876" height="196" fill="none" stroke="#D8D4CC" stroke-width="1"/>
+  <line x1="48" y1="60" x2="852" y2="60" stroke="#141414" stroke-width="1"/>
+
+  <!-- Top Running Label -->
+  <text x="48" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.4" fill="#8B2635">PREFACE</text>
+  <text x="852" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#666666">NIKHILKSHAH.ME</text>
+
+  <!-- Serif Name -->
+  <text x="48" y="124" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" fill="#141414" letter-spacing="-0.8">Nikhil Kumar Shah</text>
+
+  <!-- Subtitle -->
+  <text x="48" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#666666">Systems, Data Analytics &amp; Software Architecture.</text>
+
+  <!-- Bottom Meta Line -->
+  <line x1="48" y1="184" x2="852" y2="184" stroke="#D8D4CC" stroke-width="1"/>
+  <text x="48" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6" fill="#666666">IIT MADRAS · BS DATA SCIENCE</text>
+  <text x="852" y="199" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#141414">FOUNDER @ CODEON</text>
+</svg>
