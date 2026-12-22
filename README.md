@@ -1,26 +1,9 @@
 <p align="left">
-  <a href="https://www.nikhilkshah.me">
-    <img src="./header.svg" alt="Nikhil Kumar Shah — Profile Monograph" width="100%" />
-  </a>
+  <a href="https://www.nikhilkshah.me"><img src="./profile.svg" alt="Nikhil Kumar Shah" width="100%" /></a>
 </p>
 
+<br />
+
 <p align="center">
-  <a href="https://www.nikhilkshah.me">
-    <img src="https://img.shields.io/badge/PORTFOLIO-141414?style=flat-square&logoColor=F9F7F2" alt="Portfolio" />
-  </a>
-  <a href="https://www.nikhilkshah.me/work">
-    <img src="https://img.shields.io/badge/CH._I-WORKS-F2EFE9?style=flat-square&labelColor=141414&color=8B2635" alt="Works" />
-  </a>
-  <a href="https://www.nikhilkshah.me/insights">
-    <img src="https://img.shields.io/badge/CH._II-INSIGHTS-F2EFE9?style=flat-square&labelColor=141414&color=8B2635" alt="Insights" />
-  </a>
-  <a href="https://www.nikhilkshah.me/about">
-    <img src="https://img.shields.io/badge/CH._III-ABOUT-F2EFE9?style=flat-square&labelColor=141414&color=8B2635" alt="About" />
-  </a>
-  <a href="mailto:nikhilkumarshah.official@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-141414?style=flat-square&logoColor=F9F7F2" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/nikhilkumarshah/">
-    <img src="https://img.shields.io/badge/LINKEDIN-141414?style=flat-square&logoColor=F9F7F2" alt="LinkedIn" />
-  </a>
+  <a href="https://www.nikhilkshah.me"><img src="./btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.nikhilkshah.me/work"><img src="./btn-works.svg" alt="Works" /></a>&nbsp;&nbsp;<a href="https://www.nikhilkshah.me/insights"><img src="./btn-insights.svg" alt="Insights" /></a>&nbsp;&nbsp;<a href="https://www.nikhilkshah.me/about"><img src="./btn-about.svg" alt="About" /></a>&nbsp;&nbsp;<a href="mailto:nikhilkumarshah.official@gmail.com"><img src="./btn-email.svg" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikhilkumarshah/"><img src="./btn-linkedin.svg" alt="LinkedIn" /></a>
 </p>
